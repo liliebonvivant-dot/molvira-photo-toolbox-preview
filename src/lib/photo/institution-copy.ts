@@ -1,6 +1,6 @@
 import type { Institutional, Language } from './content';
 
-export const contactEmail = 'contato@molviraphoto.com';
+export const contactEmail = 'groupmolvira@gmail.com';
 type Section = { heading: string; paragraphs: string[]; email?: boolean; lovablePrivacy?: string; googlePrivacy?: string };
 type Page = { intro: string; sections: Section[] };
 
