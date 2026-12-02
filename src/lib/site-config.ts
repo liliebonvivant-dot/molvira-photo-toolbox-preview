@@ -2,6 +2,8 @@
  * Launch configuration. Every value stays empty until the owner supplies it;
  * empty values keep the site non-indexable and load no third-party scripts.
  */
+export type AdvertisingMode = 'HOUSE_ADS' | 'ADSENSE' | 'DISABLED';
+
 export const siteConfig = {
   /** Official origin, https only, no trailing slash (e.g. https://photo.example.com). */
   siteUrl: 'https://molviraphoto.com',
@@ -11,7 +13,9 @@ export const siteConfig = {
   searchConsoleToken: '1QQZByrgeFpfCFLRMDEkRnUZdvxOBc3PAmk4mR19VFE',
   /** GA4 measurement ID (G-XXXXXXXX). */
   ga4Id: import.meta.env['VITE_LOVABLE_CONNECTOR_GOOGLE_ANALYTICS_API_KEY'] ?? 'G-8DVNVSTRCH',
-  /** AdSense publisher ID (pub-XXXXXXXXXXXXXXXX). Used only for ads.txt; ads stay off. */
+  /** Central advertising switch. HOUSE_ADS shows only the approved local book showcase. */
+  advertisingMode: 'HOUSE_ADS' as AdvertisingMode,
+  /** AdSense publisher ID (pub-XXXXXXXXXXXXXXXX). Used only for ads.txt; Google ads stay off. */
   adsensePublisherId: 'pub-2354052146318758',
 };
 

@@ -145,3 +145,7 @@
 - [ ] Lançamento: GA4 e token Search Console preparados; Remover Fundo bloqueada; aguardando autorização final, domínio ativo, validação física e conformidade/fonte pública. AdSense aguarda dados reais e CMP certificado.
 
 - [ ] Remove Background: link public GitHub source (AGPL) — waiting for owner to connect GitHub and make repo public
+
+## Publicidade própria temporária — 2 de dezembro de 2026
+- [x] Adicionar os quatro livros oficiais aos espaços reservados, com capas locais otimizadas, textos EN/PT/ES e links patrocinados.
+- [x] Centralizar HOUSE_ADS / ADSENSE / DISABLED mantendo Google AdSense desativado; 13 testes direcionados e verificações em computador, tablet e celular passaram, sem publicar.
