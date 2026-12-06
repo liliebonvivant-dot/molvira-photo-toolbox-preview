@@ -61,5 +61,5 @@ use the editor.
 - Isolate E-commerce UI/copy and margin-clipped output composition; reuse social placement, source budgets, bounded encoding and delivery without changing existing editors, and bound previews to 4 MP so exact preset pixels remain inspectable without unbounded custom allocations.
 - Dispatch public tools through a typed workspace registry; exclude licensing-held processors from its imports so their workers are not bundled publicly.
 - Share boundary-only currency normalization between price editors so amounts stay literal and selected currency appears once.
-- Run renewed BiRefNet feasibility only through an internal loopback harness outside application routes; preserve the closed access boundary and never infer mobile safety from image pixel budgets alone.
-- Tool pages render a localized server-side guide (src/lib/photo/guides) through ReservedSpace via ToolContext, before at most one house ad in the page language, so editorial content outweighs advertising without editing each editor.
+- BiRefNet feasibility runs only in an internal loopback harness, never app routes.
+- Tool guides (src/lib/photo/guides) render via ToolContext in ReservedSpace before one page-language house ad, so content outweighs ads.
