@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { institutional, languages, langIndex, pageHead, tools } from '@/lib/photo/content';
 import { ecosystemSlugs } from '@/lib/photo/ecosystem';
+import { articles } from '@/lib/photo/articles';
 
 describe('localized navigation structured data', () => {
   for (const lang of languages) {
@@ -10,8 +11,9 @@ describe('localized navigation structured data', () => {
         ...tools.map(tool => tool.slugs[index]),
         ...Object.values(institutional).map(values => values[index]),
         ecosystemSlugs[lang],
+        ...articles.map(a => a.slugs[index]),
       ];
-      expect(slugs).toHaveLength(20);
+      expect(slugs).toHaveLength(26);
       for (const slug of slugs) {
         const head = pageHead(lang, slug);
         expect(head.scripts).toHaveLength(1);

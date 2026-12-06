@@ -18,9 +18,9 @@ describe('launch configuration', () => {
     expect(robotsTxt(live)).toContain('Sitemap: https://photo.example.com/sitemap.xml');
     expect(adsTxt(live)).toBe('google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0\n');
   });
-  it('lists home, 13 tools and 6 institutional pages in three languages (60 URLs)', () => {
+  it('lists home, 13 tools and 6 institutional pages in three languages and 6 guides (78 URLs)', () => {
     const xml = sitemapXml(live);
-    expect(xml.match(/<url>/g)?.length).toBe(60);
+    expect(xml.match(/<url>/g)?.length).toBe(78);
     expect(xml).toContain('<loc>https://photo.example.com/en/remove-image-background</loc>');
     expect(xml).toContain('<loc>https://photo.example.com/pt/remover-fundo-de-imagem</loc>');
     expect(xml).toContain('<loc>https://photo.example.com/es/eliminar-fondo-de-imagen</loc>');

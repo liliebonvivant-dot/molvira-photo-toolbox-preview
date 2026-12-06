@@ -145,7 +145,7 @@ export function ConvertWorkspace({ tool, lang, slug }: {tool: Tool; lang: Langua
   <ReservedSpace lang={lang}/>
   <section className="how-section"><h2>{r.how}</h2><div className="steps-grid">{[[r.first,r.firstDesc],[r.second,r.secondDesc],[r.third,r.thirdDesc]].map(([title,desc],n)=><div key={title}><span className="step-number">{n+1}</span><h3>{title}</h3><p>{desc}</p></div>)}</div></section>
   <section className="privacy-strip"><ShieldCheck size={25}/><div><h3>{c.private}</h3><p>{r.local}</p></div></section>
-  <section className="faq-section"><h2>{c.faq}</h2>{[[r.faq1,r.answer1],[r.faq2,r.answer2],[r.faq3,r.answer3]].map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>
+  
   <section className="related-section"><h2>{c.related}</h2><div className="tool-grid related-grid">{tools.filter(t=>t.id!==tool.id&&t.category===tool.category).slice(0,3).map(t=><ToolCard key={t.id} tool={t} lang={lang}/>)}</div></section>
  </main></Shell>;
 }
