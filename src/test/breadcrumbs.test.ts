@@ -11,7 +11,7 @@ describe('localized navigation structured data', () => {
         ...Object.values(institutional).map(values => values[index]),
         ecosystemSlugs[lang],
       ];
-      expect(slugs).toHaveLength(19);
+      expect(slugs).toHaveLength(20);
       for (const slug of slugs) {
         const head = pageHead(lang, slug);
         expect(head.scripts).toHaveLength(1);
