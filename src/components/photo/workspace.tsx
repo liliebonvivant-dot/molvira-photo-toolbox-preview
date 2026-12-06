@@ -1,3 +1,4 @@
+import { ToolContext } from './tool-guide';
 import { EcommerceWorkspace } from './ecommerce-workspace';
 import { ProductAdWorkspace } from './product-ad-workspace';
 import { WhatsAppWorkspace } from './whatsapp-workspace';
@@ -16,5 +17,5 @@ import { InstagramWorkspace } from './instagram-workspace';
 const workspaces = { ecommerce: EcommerceWorkspace, 'product-ad': ProductAdWorkspace, whatsapp: WhatsAppWorkspace, instagram: InstagramWorkspace, collage: CollageWorkspace, text: TextEditorWorkspace, 'white-background': WhiteBackgroundWorkspace, 'remove-background': BackgroundWorkspace, watermark: WatermarkWorkspace, compress: CompressWorkspace, resize: ResizeWorkspace, crop: CropWorkspace, convert: ConvertWorkspace };
 export function Workspace(props: {tool:Tool;lang:Language;slug:string}) {
   const Editor=workspaces[props.tool.id];
-  return <Editor {...props}/>;
+  return <ToolContext.Provider value={props.tool.id}><Editor {...props}/></ToolContext.Provider>;
 }

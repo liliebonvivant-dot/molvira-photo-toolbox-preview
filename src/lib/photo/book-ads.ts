@@ -13,6 +13,7 @@ export const bookAdCopy = {
 export const books = [
   {
     id: 'mente-milionaria',
+    language: 'pt',
     title: 'MENTE MILIONÁRIA: 20 Passos Para Pensar Grande, Agir Diferente e Construir Seu Futuro',
     author: 'Elson Namuk Larey II',
     url: 'https://www.amazon.com.br/dp/B0HSJ852QS',
@@ -25,6 +26,7 @@ export const books = [
   },
   {
     id: 'les-potins',
+    language: 'pt',
     title: 'LES POTINS: Entre Champanhe, Coroas e Escândalos',
     author: 'Arthur B C da Silveira',
     url: 'https://a.co/d/0cwCLDPQ',
@@ -37,6 +39,7 @@ export const books = [
   },
   {
     id: 'the-roses-we-keep',
+    language: 'en',
     title: 'The Roses We Keep: A Novel of Love, Time, and All That We Can Never Forget',
     author: 'Arthur B C da Silveira',
     url: 'https://a.co/d/09axVAK6',
@@ -49,6 +52,7 @@ export const books = [
   },
   {
     id: 'as-rosas-que-guardamos',
+    language: 'pt',
     title: 'As Rosas que Guardamos: Um romance sobre o amor, o tempo e aquilo que jamais conseguimos esquecer',
     author: 'Arthur B C da Silveira',
     url: 'https://a.co/d/0iAtbUXG',
@@ -63,4 +67,10 @@ export const books = [
 
 export function bookDescription(book: (typeof books)[number], lang: Language) {
   return book.descriptions[lang];
+}
+
+/** Books written in the page language; Spanish pages fall back to the English title. */
+export function booksFor(lang: Language) {
+  const wanted = lang === 'es' ? 'en' : lang;
+  return books.filter(book => book.language === wanted);
 }

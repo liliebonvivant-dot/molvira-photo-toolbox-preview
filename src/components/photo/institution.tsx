@@ -24,7 +24,7 @@ export function Institution({ lang, slug, page }: { lang: Language; slug: string
       </div>
       {src && (page === 'about' || page === 'privacy') && <p className="institution-paragraph">{src.notice} <a href={src.url} target="_blank" rel="noopener">{src.link}</a></p>}
       <nav className="mt-10 flex flex-wrap gap-x-5 gap-y-3 border-t border-border pt-6 text-sm" aria-label={c.legal}>
-        {(['about', 'contact', 'privacy', 'terms', 'cookies'] as const).filter(key => key !== page).map(key => <Link key={key} className="text-primary underline underline-offset-4" to="/$lang/$page" params={{ lang, page: institutional[key][langIndex(lang)] }}>{c[key]}</Link>)}
+        {(['about', 'faq', 'contact', 'privacy', 'terms', 'cookies'] as const).filter(key => key !== page).map(key => <Link key={key} className="text-primary underline underline-offset-4" to="/$lang/$page" params={{ lang, page: institutional[key][langIndex(lang)] }}>{c[key]}</Link>)}
       </nav>
       <p className="institution-philosophy">Easy · Free · Private.</p>
     </main>
